@@ -1,5 +1,5 @@
 
 ***
 Made by Beano09
-                                      [List of Pages](I'm Lost)
+                                      [List of Pages](Im Lost)
                                          `echo Hello World!`
